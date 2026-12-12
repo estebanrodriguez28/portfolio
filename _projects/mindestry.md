@@ -3,7 +3,7 @@ layout: page
 title: Mindestry
 tags: [React.js, Express.js, MongoDB]
 date: 2025-2-17
-image: /assets/img/mindestry.webp
+image: assets/img/mindestry.webp
 
 caption: Mindestry, a mental health app
 description: >

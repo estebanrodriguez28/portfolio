@@ -3,7 +3,7 @@ layout: page
 title: Product Card
 tags: [Frontend Mentor, HTML/CSS, SCSS]
 date: 2026-11-27
-image: /assets/img/product-card.webp
+image: assets/img/product-card.webp
 
 caption: Product Card From Front End Mentor
 description: >

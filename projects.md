@@ -24,7 +24,7 @@ title: Projects
 {% endif %}
 
 <div class="project" markdown="1">
-![]({{ project.image }})
+![]({{ site.baseurl}}/{{project.image}} )
 
 <div class="project__content" markdown="1">
 

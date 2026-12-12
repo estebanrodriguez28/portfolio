@@ -3,7 +3,7 @@ layout: page
 title: Student Dining Dashboard
 tags: [USD Senior Project, HTML/CSS, Python, PowerBI]
 date: 2025-5-26
-image: /assets/img/dining-dashboard.webp
+image: assets/img/dining-dashboard.webp
 
 caption: Student Dining Dashboard
 description: >

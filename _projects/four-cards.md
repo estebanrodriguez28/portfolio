@@ -3,7 +3,7 @@ layout: page
 title: Four Card Feature Section
 tags: [Frontend Mentor, HTML/CSS, SCSS]
 date: 2026-12-2
-image: /assets/img/four-card.webp
+image: assets/img/four-card.webp
 
 caption: Four Card Feature Section From Front End Mentor
 description: >

@@ -3,7 +3,7 @@ layout: page
 title: Testimonial Grid Section
 tags: [Frontend Mentor, HTML/CSS, SCSS]
 date: 2026-12-2
-image: /assets/img/testimonial-grid.webp
+image: assets/img/testimonial-grid.webp
 
 caption: Testimonial Grid Section Challenge From Front End Mentor
 description: >

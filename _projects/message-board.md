@@ -3,7 +3,7 @@ layout: page
 title: Message Board
 tags: [USD Senior Project, HTML/CSS, Python, PostgreSQL]
 date: 2025-5-26
-image: /assets/img/message-board.webp
+image: assets/img/message-board.webp
 
 caption: Student Dining Dashboard
 description: >
