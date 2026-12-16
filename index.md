@@ -1,4 +1,4 @@
 ---
-title: Welcome
+url: /
 cover: true
 ---
