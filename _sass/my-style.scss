@@ -21,9 +21,10 @@ $tablet-bp: 768px;
   }
 }
 
-// Disables browser from handling panning/swipe gestures
-#_drawer {
-  touch-action: none;
+// Disables vertical scrolling on sidebar menu, makes sidebar menu fit on mobile devices
+#_sidebar {
+  overflow-y: hidden;
+  min-height: 100dvh;
 }
 
 .projects-grid {

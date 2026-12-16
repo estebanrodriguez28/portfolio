@@ -60,7 +60,10 @@ Code for integrating CloudFlare's email protection with Hydejack's single page a
             }
         })());
     });
-  const sidebar = document.getElementById("_drawer");
+  /*
+  const sidebar = document.getElementsByClassName(
+    ".sidebar-bg.sidebar-overlay",
+  );
   sidebar.addEventListener("touchstart", handleTouchStart, { passive: false });
   sidebar.addEventListener("touchmove", handleTouchMove, { passive: false });
   sidebar.addEventListener("touchend", handleTouchEnd, { passive: false });
@@ -76,6 +79,7 @@ Code for integrating CloudFlare's email protection with Hydejack's single page a
   }
 
   function handleTouchStart(evt) {
+    console.log(evt.target);
     const firstTouch = getTouches(evt)[0];
     xDown = firstTouch.clientX;
     yDown = firstTouch.clientY;
@@ -83,6 +87,7 @@ Code for integrating CloudFlare's email protection with Hydejack's single page a
 
   function handleTouchMove(evt) {
     if (xDown == null || yDown == null) {
+      console.log("xDown or yDown null");
       return;
     }
 
@@ -93,28 +98,31 @@ Code for integrating CloudFlare's email protection with Hydejack's single page a
     var yDiff = yDown - yUp;
 
     if (Math.abs(xDiff) > Math.abs(yDiff)) {
-      /*most significant*/
+      // most significant
       if (xDiff > 0) {
-        /* right swipe */
+        // right swipe 
       } else {
-        /* left swipe */
+        // left swipe
       }
     } else {
       if (yDiff > 0) {
-        /* down swipe */
+        // down swipe 
+        console.log("down swipe");
         evt.preventDefault();
       } else {
-        /* up swipe */
+        // up swipe 
+        console.log("up swipe");
         evt.preventDefault();
       }
     }
   }
 
   function handleTouchEnd(evt) {
-    /* reset values */
+    // reset values 
     xDown = null;
     yDown = null;
   }
+  */
 </script>
 
 {% comment %}
