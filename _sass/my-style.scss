@@ -26,6 +26,11 @@ html:has(#_drawer[opened]) {
   overflow: hidden;
 }
 
+// Adapt the sidebars height to fit mobile browsers
+hy-drawer.loaded .sidebar {
+  min-height: 100dvh;
+}
+
 .projects-grid {
   display: grid;
   grid-template-columns: 1fr;
