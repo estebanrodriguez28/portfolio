@@ -61,8 +61,8 @@ Code for integrating CloudFlare's email protection with Hydejack's single page a
         })());
     });
   const sidebar = document.getElementById("_drawer");
-  sidebar.addEventListener("touchstart", handleTouchStart, false);
-  sidebar.addEventListener("touchmove", handleTouchMove, false);
+  sidebar.addEventListener("touchstart", handleTouchStart, { passive: false });
+  sidebar.addEventListener("touchmove", handleTouchMove, { passive: false });
   var xDown = null;
   var yDown = null;
 
@@ -74,6 +74,7 @@ Code for integrating CloudFlare's email protection with Hydejack's single page a
   }
 
   function handleTouchStart(evt) {
+    evt.preventDefault();
     const firstTouch = getTouches(evt)[0];
     xDown = firstTouch.clientX;
     yDown = firstTouch.clientY;
