@@ -60,7 +60,8 @@ menu:
     url: /example/
   - title: Documentation
     url: /docs/
-
+  - title: Welcome
+    url: /
   - title: About
     url: /about/
   - title: Projects
