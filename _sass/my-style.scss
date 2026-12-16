@@ -21,10 +21,9 @@ $tablet-bp: 768px;
   }
 }
 
-// Disables vertical scrolling on sidebar menu, makes sidebar menu fit on mobile devices
-#_sidebar {
-  overflow-y: hidden;
-  min-height: 100dvh;
+// Disables vertical scrolling on sidebar menu when opened
+html:has(#_drawer[opened]) {
+  overflow: hidden;
 }
 
 .projects-grid {
