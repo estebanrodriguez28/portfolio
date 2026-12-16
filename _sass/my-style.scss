@@ -21,6 +21,11 @@ $tablet-bp: 768px;
   }
 }
 
+// Disables browser from handling panning/swipe gestures
+#_drawer {
+  touch-action: none;
+}
+
 .projects-grid {
   display: grid;
   grid-template-columns: 1fr;
