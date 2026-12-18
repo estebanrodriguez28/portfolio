@@ -1,6 +1,8 @@
 $gray-bg: rgba(255, 255, 255, 0.033);
 $dark-mode-body-bg: hsl(200.8695652174, 5.9895833333%, 17.5%);
 $tablet-bp: 768px;
+$sky-blue: rgb(0, 174, 239);
+$sky-blue-faded: rgba(0, 174, 239, 0.5);
 .dl-table {
   a {
     @supports (
@@ -126,7 +128,7 @@ hy-drawer.loaded .sidebar {
   }
 }
 
-#resume-layout {
+.resume-layout {
   h1,
   h2 {
     margin: 0;
@@ -134,6 +136,80 @@ hy-drawer.loaded .sidebar {
   }
   h2 {
     color: var(--gray);
+  }
+  .columns {
+    margin-left: -2.5rem;
+  }
+
+  .bold {
+    font-weight: var(--font-weight-bold);
+  }
+
+  a.external::after,
+  a[href*="://"]:not(.no-mark-external):not(.no-mark)::after,
+  a.no-push-state:not(.no-mark-external):not(.no-mark)::after {
+    content: "";
+  }
+
+  .contact {
+    margin-top: 2rem;
+    dl {
+      margin-bottom: 0;
+    }
+
+    dt {
+      clear: both;
+      float: left;
+      width: 2rem;
+    }
+
+    dt,
+    dd {
+      margin-bottom: 0.5rem;
+    }
+
+    dt [class*="icon-"] {
+      font-size: 1.17rem;
+      position: relative;
+      top: 2px;
+    }
+
+    dd {
+      float: left;
+      margin-left: 0;
+      width: calc(100% - 2rem);
+      padding-left: 0.25rem;
+    }
+  }
+
+  .column {
+    float: left;
+    padding-left: 2.5rem;
+    width: 100%;
+  }
+
+  @media screen and (min-width: 86em) {
+    .column-3-5 {
+      width: 66.67%;
+    }
+
+    .column-2-5 {
+      width: 33.33%;
+    }
+  }
+
+  @media screen and (min-width: 1664px) {
+    .columns-break {
+      width: calc(50vw + 22rem);
+    }
+    .columns-break > .column-3-5 {
+      width: 54rem;
+    }
+
+    .columns-break > .column-2-5 {
+      width: calc(50vw + 22rem - 54rem);
+      max-width: 24.5rem;
+    }
   }
 }
 
@@ -153,8 +229,8 @@ a.btn {
 
 .btn-primary {
   color: #fff;
-  background-color: rgb(0, 174, 239);
-  border-color: rgb(0, 174, 239);
+  background-color: $sky-blue;
+  border-color: $sky-blue;
   box-shadow: 0.1em 0.1em 0.25rem rgba(0, 0, 0, 0.25);
 }
 
@@ -190,4 +266,21 @@ a.btn {
 }
 .mt1 {
   margin-top: 1rem;
+}
+
+.columns::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+@supports (text-decoration-thickness: initial) and
+  (text-underline-offset: initial) {
+  .content a:not(.btn):not(.no-hover) {
+    text-decoration-color: $sky-blue-faded;
+  }
+
+  .content a:not(.btn):not(.no-hover):hover {
+    text-decoration-color: $sky-blue;
+  }
 }
