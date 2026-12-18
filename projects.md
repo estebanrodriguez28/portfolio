@@ -3,6 +3,8 @@ layout: page
 title: Projects
 ---
 
+<div class="projects-grid" markdown="1">
+
 {% assign newest_projects = site.projects | reverse %}
 {% for project in newest_projects %}
 {% assign gh_url = "" %}
@@ -54,4 +56,7 @@ title: Projects
 </div>
 <a class="view" href="{{ external_url }}"></a>
 </div>
+
 {% endfor %}
+
+</div>

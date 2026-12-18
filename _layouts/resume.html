@@ -1,0 +1,15 @@
+---
+layout: base
+---
+
+<article class="page mb6" role="article" id="resume-layout">
+  <header>
+    <h1 class="page-title">Esteban Rodriguez</h1>
+    <h2>Full Stack Engineer</h2>
+    {% include components/message.html text=page.description
+    hide=page.hide_description %}
+  </header>
+  {{ content }}
+</article>
+
+{% include components/dingbat.html %} {% include body/comments.html %}
