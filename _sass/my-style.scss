@@ -26,6 +26,12 @@ html:has(#_drawer[opened]) {
   overflow: hidden;
 }
 
+// Make the title (my name) stay on one line instead of wrapping with two lines
+.sidebar-title {
+  .h1 {
+    white-space: nowrap;
+  }
+}
 // Adapt the sidebars height to fit mobile browsers
 hy-drawer.loaded .sidebar {
   min-height: 100dvh;

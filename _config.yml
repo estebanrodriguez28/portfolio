@@ -19,16 +19,16 @@ baseurl: /portfolio
 lang: en
 
 # The title of your blog. Used in the sidebar and the browser tab.
-title: Starter Kit
+title: Esteban Rodriguez
 
 # A short description (~150 chars) of the page used for the meta description tag.
 # Can use markdown, but no more than one paragraph (enforced by `>`)
 description: >
-  Hydejack is a boutique Jekyll theme for hackers, nerds, and academics,
-  with a focus on personal sites that are meant to impress.
+  Esteban Rodriguez, a fullstack engineer based in the San Francisco Bay Area
+  with experience building with React.js, Node.js and Express.js
 
 # A shorter description for the sidebar.
-tagline: Full Stack Engineer, React.js, Node.js, HTML/CSS/SCSS
+tagline: "Full Stack Engineer &#124; React.js, Node.js, HTML/CSS/SCSS"
 
 # A list of keywords for your blog
 keywords: []
@@ -39,7 +39,7 @@ markdown: kramdown
 # A (square) logo for your site.
 # If provided, it will be shown at the top of the sidebar.
 # It also used by the `jekyll-seo-tag` plugin.
-logo: /assets/img/logo.png
+logo: /assets/img/optimized_e.webp
 
 # This should be the same author as first entry in `_data/authors.yml`.
 author:
@@ -48,7 +48,6 @@ author:
   email: erod9246@gmail.com
   about: |
     Esteban Rodriguez, Full Stack Engineer, HTML/CSS/SCSS
-  picture: /assets/img/optimized_e.webp
   social:
     linkedin: esteban-r-e
     github: estebanrodriguez28
